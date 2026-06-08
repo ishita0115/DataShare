@@ -1,0 +1,1 @@
+{"root":["./src/Logo.tsx","./src/api.ts","./src/crypto.ts","./src/main.tsx","./src/recent.ts","./src/theme.ts","./src/transfer.ts","./src/useRoomSocket.ts","./src/pages/NewPad.tsx","./src/pages/Pad.tsx"],"version":"5.9.3"}

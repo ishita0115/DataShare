@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>DataShare — instant, private sharing</title>
+    <meta name="description" content="Create a private, shareable room in one click. Real-time text, files & drawings. End-to-end encryption optional. No login." />
+    <meta name="theme-color" content="#0b0b12" />
+    <script>
+      // No-flash theme bootstrap: apply the saved/system theme before React mounts.
+      (function () {
+        try {
+          var t = localStorage.getItem("ds-theme");
+          if (t !== "light" && t !== "dark") {
+            t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+          }
+          document.documentElement.setAttribute("data-theme", t);
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
